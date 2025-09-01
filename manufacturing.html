@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Manufac.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/ScrollMagic.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/plugins/animation.gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.0/gsap.min.js"></script>
+    
+</head>
+<body>
+    <script>
+        
+    $(document).ready(function() {
+        
+        var controller = new ScrollMagic.Controller();
+
+     
+        var fadeInUpTimeline = gsap.timeline();
+        fadeInUpTimeline.from(".content", { opacity: 0, y: 50, duration: 1 });
+
+    
+        var scene = new ScrollMagic.Scene({
+            triggerElement: ".content",
+            triggerHook: 0.8, 
+            reverse: false 
+        })
+        .setTween(fadeInUpTimeline)
+        .addTo(controller);
+    });
+    $(document).ready(function() {
+      
+        var controller = new ScrollMagic.Controller();
+
+        var fadeInUpTimeline = gsap.timeline();
+        fadeInUpTimeline.from(".Produ h2", { opacity: 0, y: 50, duration: 1 });
+
+       
+        var scene = new ScrollMagic.Scene({
+            triggerElement: ".Produ h2",
+            triggerHook: 0.8, 
+            reverse: false
+        })
+        .setTween(fadeInUpTimeline)
+        .addTo(controller);
+    });
+    
+    $(document).ready(function() {
+    
+    var controller = new ScrollMagic.Controller();
+
+  
+    var fadeInUpTimeline = gsap.timeline();
+    fadeInUpTimeline.from(".Staff ", { opacity: 0, y: 50, duration: 1 });
+
+    var scene = new ScrollMagic.Scene({
+        triggerElement: ".Staff",
+        triggerHook: 0.2,
+        reverse: false 
+    })
+    .setTween(fadeInUpTimeline)
+    .addTo(controller);
+});
+
+$(document).ready(function() {
+    
+    var controller = new ScrollMagic.Controller();
+
+    
+    var slideDownTimeline = gsap.timeline();
+    slideDownTimeline.from(".imgmap", { opacity: 0, y: -50, duration: 1 }); 
+
+    
+    var scene = new ScrollMagic.Scene({
+        triggerElement: ".imgmap",
+        triggerHook: 0.5,
+        reverse: true 
+    })
+    .setTween(slideDownTimeline)
+    .addTo(controller);
+});
+
+
+
+    </script>
+  
+    <div class="hero">
+        <div class="navbar">
+
+            <img src="MAIN.png" class="logo"style="height: 100px;width: 150px;">
+            <a href="CONTACT US.php"><button type="button"> Sign Up </button></a>
+        </div>
+        <ul class="navbar">
+            <li><a href="home.php"> HOME  </a></li>
+            <li><a href="PRODUCT.html"> PRODUCTS </a></li>
+            <li><a href="SALES.html"> SALES  </a></li>
+            <li><a href="MANUFACTURING.html"> MANUFACTURING  </a></li>
+            <li><a href="CONTACT US.php"> CONTACT US  </a></li>
+         </ul>
+         <div class="content">
+            <h1> MANUFACTURING </h1>
+        </div>
+    </div>
+    <section>
+        <div class="Produ">
+            <h2>Production </h2>
+            <p>It is our mission to ensure that the equipment or machinery employed in the production process of high-quality medicine is of topmost quality. Our production plant comprises state-of-the-art equipment from UK, USA, Germany, France, Italy and China.  The production facilities are continuously upgraded and improved to keep pace with technological changes and Good Manufacturing Practices.</p>
+        </div>
+    </section>
+    <br>
+     <div class="Staff">
+        <img src="our_staff.webp" alt="OUR STAFF">
+        <h2>Our Staff</h2>
+        <br>
+        <p> All resources at Highnoon are highly qualified and skilled. Our staff is fully cognizant of recent developments in pharmaceutical technology.All manufacturing operations strictly adhere to specific procedures that assure the highest standards of quality in manufacturing.<br> The company keeps on introducing novel and innovative manufacturing techniques to stay abreast with the changes and competition.
+        </p>
+     </div>
+    <br>
+    <div class="client">
+        <h2> Contract Manufacturing </h2>
+        <br>
+        <p>  Many prestigious companies turn to Highnoon for contract manufacturing, including Abbott Laboratories Limited, Biogenics Pakistan Limited, Chiesi Pharmaceuticals Limited, and OBS Pakistan Limited. Highnoon manages its capacity efficiently and caters well to the manufacturing needs. This is yet another indicator of the esteem at which the industry places Highnoon’s manufacturing capability.  </p>
+    </div>
+    <br>
+    <div class="imgmap">
+    <div class="Abbott">
+    <img src="abbo.png" alt="Workplace" usemap="#workmap" >
+    <map name="workmap">
+      <area shape="rect" coords="50,30,320,220" alt="Computer" href="https://www.pk.abbott/">
+    </map>
+    </div>
+    <br>
+    <div class="Chi">
+        <img src="chi.png" alt="Workplace" usemap="#workmap" >
+        <map name="workmap">
+          <area shape="rect" coords="50,30,340,220" alt="Computer" href="http://www.chiesipakistan.com/">
+        </map>
+        </div>
+    </div>
+
+        </body>
+        <footer class="footer">
+            <section class="container">
+                <div class="row">
+                  <div class="footer-col">
+                    <h4> company </h4>
+                    <ul>
+                      <li><a href="#">About Us</a></li>
+                      <li><a href="#"> Our Services</a></li>
+                      <li><a href="#">Privacy Policy</a></li>
+                      <li><a href="#">Affiliate Program</a></li>
+                    </ul>
+                  </div>
+              <br>
+              <section class="footer-col">
+                  <h4> follow us </h4>
+                  <div class="social-links">
+                  <ul>
+                    <li><a href="#"><i class="fab fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fab fa-pinterest"></i></a></li>
+                  </ul>
+              </div>
+            </section>
+          </section>
+          </footer>
+        </html>

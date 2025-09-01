@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <link rel="stylesheet" href="products (2) .css">
+   <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <title>Products</title>
+</head>
+<body>
+    <div class="header">
+        
+        <div class="navbar">
+            <img src="MAIN.png"  class="logo"style="height: 100px;width: 150px;">
+            <a href="CONTACT US.php"><button type="button"> Sign Up </button></a>
+        </div>
+        <ul>
+            <li><a href="home.php">Home</a></li>
+            <li><a href="PRODUCT.html">Products</a></li>
+            <li><a href="SALES.html">Sales</a></li>
+            <li><a href="MANUFACTURING.html">Manufacturing</a></li>
+            <li><a href="orders.php">ORDERS</a></li>
+            <li><a href="CONTACT US.php">Contact Us</a></li>
+        </ul>
+        
+    </div>
+    <div class="navbar-b">
+        <div class="dropdown">
+            <select id="categoryDropdown">
+                <option value="All">Categories</option>
+                <option value="Analgesics">Analgesics</option>
+                <option value="Antibiotics">Antibiotics</option>
+                <option value="Anticonvulsants">Anticonvulsants</option>
+                <option value="Antiemetics">Antiemetics</option>
+                <option value="Antifungals">Antifungals</option>
+            </select>
+        </div>
+        <form id="productSearchForm" onsubmit="searchProducts(); return false;">
+            <div class="search-bar">
+                <input type="text" id="searchBar" name="productName" placeholder="Search...">
+                <button type="submit"><i class="fa fa-search"></i></button>
+            </div>
+        </form>
+        <div class="cart">
+            <a href="cart.html"><i class="fa fa-cart-arrow-down"></i> </a>
+            <p id="cartAmount">0</p>
+        </div>
+       
+    </div>
+    <div class="container" id="root"></div>
+    
+    <script src="product.js"></script>
+  
+</body>
+</html>

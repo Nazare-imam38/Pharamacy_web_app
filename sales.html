@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="sales.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+    <script src="SALES.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/ScrollMagic.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/plugins/animation.gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.0/gsap.min.js"></script>
+    <script>
+    
+
+  $(document).ready(function() {
+        // Initialize ScrollMagic controller
+        var controller = new ScrollMagic.Controller();
+
+        // Create a fade-in-up timeline
+        var fadeInUpTimeline = gsap.timeline();
+        fadeInUpTimeline.from(".content", { opacity: 0, y: 50, duration: 1 });
+
+        // Create a ScrollMagic scene
+        var scene = new ScrollMagic.Scene({
+            triggerElement: ".content",
+            triggerHook: 0.8, 
+            reverse: false 
+        })
+        .setTween(fadeInUpTimeline)
+        .addTo(controller);
+    });
+
+    $(document).ready(function() {
+        // Initialize ScrollMagic controller
+        var controller = new ScrollMagic.Controller();
+
+        // Create a fade-in-up timeline
+        var fadeInUpTimeline = gsap.timeline();
+        fadeInUpTimeline.from(".Buss", { opacity: 0, y: 50, duration: 1 });
+
+        // Create a ScrollMagic scene
+        var scene = new ScrollMagic.Scene({
+            triggerElement: ".Buss",
+            triggerHook: 0.8, 
+            reverse: false 
+        })
+        .setTween(fadeInUpTimeline)
+        .addTo(controller);
+    });
+   
+    $(document).ready(function() {
+  
+    var controller = new ScrollMagic.Controller();
+
+    
+    var fadeInUpTimelinePartn = gsap.timeline();
+    fadeInUpTimelinePartn.from(".Partn", { opacity: 0, y: 50, duration: 1 });
+
+    
+    var scenePartn = new ScrollMagic.Scene({
+        triggerElement: ".Partn",
+        triggerHook: 0.8, 
+        reverse: true 
+    })
+    .setTween(fadeInUpTimelinePartn)
+    .addTo(controller);
+
+   
+    var fadeInUpTimelinePartne = gsap.timeline();
+    fadeInUpTimelinePartne.from(".partne", { opacity: 0, y: 50, duration: 1 });
+
+   
+    var scenePartne = new ScrollMagic.Scene({
+        triggerElement: ".partne",
+        triggerHook: 0.8, 
+        reverse: true 
+    })
+    .setTween(fadeInUpTimelinePartne)
+    .addTo(controller);
+});
+
+</script>
+</head>
+<body>
+    <div class="hero">
+        <div class="navbar">
+
+            <img src="MAIN.png" class="logo"style="height: 100px;width: 150px;">
+            <a href="CONTACT US.php"><button type="button"> Sign Up </button></a>
+        </div>
+        <ul class="navbar">
+            <li><a href="home.html"> HOME  </a></li>
+            <li><a href="PRODUCT.html"> PRODUCTS </a></li>
+            <li><a href="sales.html"> SALES  </a></li>
+            <li><a href="manufacturing.html"> MANUFACTURING  </a></li>
+            <li><a href="CONTACT US.php"> CONTACT US  </a></li>
+         </ul>
+         <div class="content">
+            <h1> BUSINESS PARTNERS </h1>
+        </div>
+    </div>
+    <div class="Buss" >
+      <h2> BUSINESS PARTNERS </h2>
+    </div>    
+       <div class="Partn">
+        <img src="Almiral.png" alt="Logo" usemap="#imag-logo" style="height: 200px; width: 250px;">
+        <map name="imag-logo">
+            <area shape="rect" coords="90,69,290,209" href="https://www.pk.abbott/" alt="logo">
+        </map>
+        <div class="Chi">
+            <img src="Chugai.png" alt="Workplace" usemap="#workmap" style="height: 200px; width: 250px;" >
+            <map name="workmap">
+              <area shape="rect" coords="39,74,324,208" alt="Computer" href="https://www.chugai-pharm.co.jp/english/">
+            </map>
+            </div>
+            <div class="cilp">
+                <img src="cilp.png" alt="Workplace" usemap="#workp" style="height: 200px; width: 250px;" >
+                <map name="workp">
+                  <area shape="rect" coords="59,69,319,189" alt="Computer" href="https://www.cipla.com/">
+                </map>
+                </div>
+                <div class="cilp">
+                    <img src="Mitsh.png" alt="Workplace" usemap="#workp" style="height: 200px; width: 250px;" >
+                    <map name="workp">
+                      <area shape="rect" coords="59,69,319,189" alt="Computer" href="https://www.mt-pharma.co.jp/">
+                    </map>
+                    </div>      
+                     
+        </div>
+        <div class="partne">
+            <div class="je">
+            <img src="jw.png" alt="Workplace" usemap="#wor" style="height: 200px; width: 250px;" >
+                    <map name="wor">
+                      <area shape="rect" coords="60,69,308,190" alt="Computer" href="https://www.mt-pharma.co.jp/">
+                    </map>
+                    </div> 
+                    <div class="tr">
+            <img src="trb.png" alt="Workplace" usemap="#workp" style="height: 200px; width: 250px;" >
+                     <map name="workp">
+                      <area shape="rect" coords="40,79,344,209" alt="Computer" href="https://www.mt-pharma.co.jp/">
+                    </map>
+                    </div>             
+        </div>
+  
+</body>
+<footer class="footer">
+  <section class="container">
+      <div class="row">
+        <div class="footer-col">
+          <h4> company </h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#"> Our Services</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Affiliate Program</a></li>
+          </ul>
+        </div>
+    <br>
+    <section class="footer-col">
+        <h4> follow us </h4>
+        <div class="social-links">
+        <ul>
+          <li><a href="#"><i class="fab fa-facebook"></i></a></li>
+          <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+          <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+          <li><a href="#"><i class="fab fa-pinterest"></i></a></li>
+        </ul>
+    </div>
+  </section>
+</section>
+</footer>
+</html>
